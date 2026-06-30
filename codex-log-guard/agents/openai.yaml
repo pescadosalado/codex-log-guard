@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Log Guard"
+  short_description: "Reduce Codex local SQLite log churn by blocking low-level logs."
+  default_prompt: "Use $codex-log-guard to inspect Codex local logs, install the TRACE/DEBUG/INFO blocking trigger, verify write reduction, or remove the trigger."
